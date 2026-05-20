@@ -1,0 +1,1 @@
+Structure to pass to the client
